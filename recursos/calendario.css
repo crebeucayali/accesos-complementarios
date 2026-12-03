@@ -36,104 +36,104 @@
 .bloque-institucional .detalle-institucional{margin-top:4px;color:rgba(255,255,255,.94);font-size:.88rem;font-weight:750;line-height:1.25}
 
 /* Fotografías: mayo 08, 18 y 20; junio 05 y 30; julio 02, 07, 08, 09 y 10 */
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(2) td:nth-child(5),
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(1),
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(3),
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(5),
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(2),
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(1) td:nth-child(4),
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(2),
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(3),
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(4),
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(5){cursor:zoom-in}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(2) td:nth-child(5),
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(1),
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(3),
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(5),
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(2),
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(1) td:nth-child(4),
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(2),
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(3),
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(4),
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(5){cursor:zoom-in}
 
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(2) td:nth-child(5)::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(1)::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(3)::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(5)::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(2)::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(1) td:nth-child(4)::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(2)::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(3)::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(4)::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(5)::after{position:absolute;inset:4px;z-index:5;border-radius:12px;background-position:center;background-repeat:no-repeat;background-size:cover;box-shadow:0 10px 24px rgba(16,42,67,.24);content:"";opacity:0;pointer-events:none;transform:scale(.96);transition:opacity .18s ease,transform .18s ease}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(2) td:nth-child(5)::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(1)::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(3)::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(5)::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(2)::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(1) td:nth-child(4)::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(2)::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(3)::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(4)::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(5)::after{position:absolute;inset:4px;z-index:5;border-radius:12px;background-position:center;background-repeat:no-repeat;background-size:cover;box-shadow:0 10px 24px rgba(16,42,67,.24);content:"";opacity:0;pointer-events:none;transform:scale(.96);transition:opacity .18s ease,transform .18s ease}
 
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(2) td:nth-child(5)::after{background-image:url("imagenes-calendario/08-05.webp")}
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(1)::after{background-image:url("imagenes-calendario/18-05.webp")}
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(3)::after{background-image:url("imagenes-calendario/20-05.webp")}
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(5)::after{background-image:url("imagenes-calendario/05-06.webp")}
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(2)::after{background-image:url("imagenes-calendario/30-06.webp")}
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(1) td:nth-child(4)::after{background-image:url("imagenes-calendario/02-07.webp")}
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(2)::after{background-image:url("imagenes-calendario/07-07.webp")}
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(3)::after{background-image:url("imagenes-calendario/08-07.webp")}
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(4)::after{background-image:url("imagenes-calendario/09-07.webp")}
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(5)::after{background-image:url("imagenes-calendario/10-07.webp")}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(2) td:nth-child(5)::after{background-image:url("imagenes-calendario/08-05.webp")}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(1)::after{background-image:url("imagenes-calendario/18-05.webp")}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(3)::after{background-image:url("imagenes-calendario/20-05.webp")}
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(5)::after{background-image:url("imagenes-calendario/05-06.webp")}
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(2)::after{background-image:url("imagenes-calendario/30-06.webp")}
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(1) td:nth-child(4)::after{background-image:url("imagenes-calendario/02-07.webp")}
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(2)::after{background-image:url("imagenes-calendario/07-07.webp")}
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(3)::after{background-image:url("imagenes-calendario/08-07.webp")}
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(4)::after{background-image:url("imagenes-calendario/09-07.webp")}
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(5)::after{background-image:url("imagenes-calendario/10-07.webp")}
 
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(2) td:nth-child(5):hover::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(1):hover::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(3):hover::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(5):hover::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(2):hover::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(1) td:nth-child(4):hover::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(2):hover::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(3):hover::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(4):hover::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(5):hover::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(2) td:nth-child(5):active::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(1):active::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(3):active::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(5):active::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(2):active::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(1) td:nth-child(4):active::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(2):active::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(3):active::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(4):active::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(5):active::after{opacity:1;transform:scale(1)}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(2) td:nth-child(5):hover::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(1):hover::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(3):hover::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(5):hover::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(2):hover::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(1) td:nth-child(4):hover::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(2):hover::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(3):hover::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(4):hover::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(5):hover::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(2) td:nth-child(5):active::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(1):active::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(4) td:nth-child(3):active::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(5):active::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(2):active::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(1) td:nth-child(4):active::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(2):active::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(3):active::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(4):active::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(5):active::after{opacity:1;transform:scale(1)}
 
 /* Imágenes de feriados: 01-05, 24-06, 29-06, 06-07, 23-07, 28-07, 29-07 y 06-08 */
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(1) td:nth-child(5),
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(3),
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(1),
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(1),
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(4),
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(2),
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(3),
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(4){cursor:zoom-in}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(1) td:nth-child(5),
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(3),
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(1),
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(1),
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(4),
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(2),
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(3),
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(4){cursor:zoom-in}
 
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(1) td:nth-child(5)::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(3)::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(1)::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(1)::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(4)::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(2)::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(3)::after,
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(4)::after{position:absolute;inset:4px;z-index:5;border-radius:12px;background-position:center;background-repeat:no-repeat;background-size:cover;box-shadow:0 10px 24px rgba(16,42,67,.24);content:"";opacity:0;pointer-events:none;transform:scale(.96);transition:opacity .18s ease,transform .18s ease}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(1) td:nth-child(5)::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(3)::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(1)::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(1)::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(4)::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(2)::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(3)::after,
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(4)::after{position:absolute;inset:4px;z-index:5;border-radius:12px;background-position:center;background-repeat:no-repeat;background-size:cover;box-shadow:0 10px 24px rgba(16,42,67,.24);content:"";opacity:0;pointer-events:none;transform:scale(.96);transition:opacity .18s ease,transform .18s ease}
 
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(1) td:nth-child(5)::after{background-image:url("imagenes-calendario/01-05.webp")}
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(3)::after{background-image:url("imagenes-calendario/24-06.webp")}
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(1)::after{background-image:url("imagenes-calendario/29-06.webp")}
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(1)::after{background-image:url("imagenes-calendario/06-07.webp")}
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(4)::after{background-image:url("imagenes-calendario/23-07.webp")}
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(2)::after{background-image:url("imagenes-calendario/28-07.webp")}
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(3)::after{background-image:url("imagenes-calendario/29-07.webp")}
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(4)::after{background-image:url("imagenes-calendario/06-08.webp")}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(1) td:nth-child(5)::after{background-image:url("imagenes-calendario/01-05.webp")}
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(3)::after{background-image:url("imagenes-calendario/24-06.webp")}
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(1)::after{background-image:url("imagenes-calendario/29-06.webp")}
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(1)::after{background-image:url("imagenes-calendario/06-07.webp")}
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(4)::after{background-image:url("imagenes-calendario/23-07.webp")}
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(2)::after{background-image:url("imagenes-calendario/28-07.webp")}
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(3)::after{background-image:url("imagenes-calendario/29-07.webp")}
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(4)::after{background-image:url("imagenes-calendario/06-08.webp")}
 
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(1) td:nth-child(5):hover::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(3):hover::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(1):hover::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(1):hover::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(4):hover::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(2):hover::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(3):hover::after,
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(4):hover::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(1) td:nth-child(5):active::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(3):active::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(1):active::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(1):active::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(4):active::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(2):active::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(3):active::after,
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(4):active::after{opacity:1;transform:scale(1)}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(1) td:nth-child(5):hover::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(3):hover::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(1):hover::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(1):hover::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(4):hover::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(2):hover::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(3):hover::after,
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(4):hover::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(1) td:nth-child(5):active::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(3):active::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(5) td:nth-child(1):active::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(2) td:nth-child(1):active::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(4):active::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(2):active::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(5) td:nth-child(3):active::after,
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(4):active::after{opacity:1;transform:scale(1)}
 
 @media(max-width:900px){
   .grid-meses .mes{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior-inline:contain;scrollbar-gutter:stable}
@@ -157,156 +157,156 @@
   .bloque-institucional .detalle-institucional{font-size:.82rem}
 }
 /* Actividades con imagen: agosto 21 y setiembre 03, 04, 09, 10, 17 y 18. */
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(3) td:nth-child(5),
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(4),
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5),
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(3),
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(4),
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(4),
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(5){cursor:zoom-in}
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(3) td:nth-child(5),
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(4),
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5),
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(3),
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(4),
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(4),
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(5){cursor:zoom-in}
 
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(3) td:nth-child(5)::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(4)::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5)::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(3)::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(4)::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(4)::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(5)::after{position:absolute;inset:4px;z-index:5;border-radius:12px;background-position:center;background-repeat:no-repeat;background-size:cover;box-shadow:0 10px 24px rgba(16,42,67,.24);content:"";opacity:0;pointer-events:none;transform:scale(.96);transition:opacity .18s ease,transform .18s ease}
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(3) td:nth-child(5)::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(4)::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5)::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(3)::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(4)::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(4)::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(5)::after{position:absolute;inset:4px;z-index:5;border-radius:12px;background-position:center;background-repeat:no-repeat;background-size:cover;box-shadow:0 10px 24px rgba(16,42,67,.24);content:"";opacity:0;pointer-events:none;transform:scale(.96);transition:opacity .18s ease,transform .18s ease}
 
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(3) td:nth-child(5)::after{background-image:url("imagenes-calendario/21-08.webp")}
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(4)::after{background-image:url("imagenes-calendario/3-09.webp")}
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5)::after{background-image:url("imagenes-calendario/4-09.webp")}
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(3)::after{background-image:url("imagenes-calendario/9-09.webp")}
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(4)::after{background-image:url("imagenes-calendario/10-09.webp")}
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(4)::after{background-image:url("imagenes-calendario/17-09.webp")}
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(5)::after{background-image:url("imagenes-calendario/18-09.webp")}
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(3) td:nth-child(5)::after{background-image:url("imagenes-calendario/21-08.webp")}
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(4)::after{background-image:url("imagenes-calendario/3-09.webp")}
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5)::after{background-image:url("imagenes-calendario/4-09.webp")}
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(3)::after{background-image:url("imagenes-calendario/9-09.webp")}
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(4)::after{background-image:url("imagenes-calendario/10-09.webp")}
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(4)::after{background-image:url("imagenes-calendario/17-09.webp")}
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(5)::after{background-image:url("imagenes-calendario/18-09.webp")}
 
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(3) td:nth-child(5):hover::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(4):hover::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5):hover::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(3):hover::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(4):hover::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(4):hover::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(5):hover::after,
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(3) td:nth-child(5):active::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(4):active::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5):active::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(3):active::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(4):active::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(4):active::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(5):active::after{opacity:1;transform:scale(1)}
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(3) td:nth-child(5):hover::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(4):hover::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5):hover::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(3):hover::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(4):hover::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(4):hover::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(5):hover::after,
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(3) td:nth-child(5):active::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(4):active::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5):active::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(3):active::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(2) td:nth-child(4):active::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(4):active::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(5):active::after{opacity:1;transform:scale(1)}
 
 /* Imágenes verificadas: 05 de agosto y 04 de setiembre. */
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(3),
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5){cursor:zoom-in}
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(3)::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5)::after{position:absolute;inset:4px;z-index:5;border-radius:12px;background-position:center;background-repeat:no-repeat;background-size:cover;box-shadow:0 10px 24px rgba(16,42,67,.24);content:"";opacity:0;pointer-events:none;transform:scale(.96);transition:opacity .18s ease,transform .18s ease}
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(3)::after{background-image:url("imagenes-calendario/5-08.webp")}
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5)::after{background-image:url("imagenes-calendario/4-09.webp")}
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(3):hover::after,
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(3):active::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5):hover::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5):active::after{opacity:1;transform:scale(1)}
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(3),
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5){cursor:zoom-in}
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(3)::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5)::after{position:absolute;inset:4px;z-index:5;border-radius:12px;background-position:center;background-repeat:no-repeat;background-size:cover;box-shadow:0 10px 24px rgba(16,42,67,.24);content:"";opacity:0;pointer-events:none;transform:scale(.96);transition:opacity .18s ease,transform .18s ease}
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(3)::after{background-image:url("imagenes-calendario/5-08.webp")}
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5)::after{background-image:url("imagenes-calendario/4-09.webp")}
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(3):hover::after,
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(1) td:nth-child(3):active::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5):hover::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(1) td:nth-child(5):active::after{opacity:1;transform:scale(1)}
 
 /* Fotografías: imagen histórica del 03 de junio reubicada al 14 de mayo; junio 11, julio 15 y agosto 13. */
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(4),
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(2) td:nth-child(4),
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(3) td:nth-child(3),
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(2) td:nth-child(4){cursor:zoom-in}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(4),
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(2) td:nth-child(4),
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(3) td:nth-child(3),
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(2) td:nth-child(4){cursor:zoom-in}
 
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(4)::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(2) td:nth-child(4)::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(3) td:nth-child(3)::after,
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(2) td:nth-child(4)::after{position:absolute;inset:4px;z-index:5;border-radius:12px;background-position:center;background-repeat:no-repeat;background-size:cover;box-shadow:0 10px 24px rgba(16,42,67,.24);content:"";opacity:0;pointer-events:none;transform:scale(.96);transition:opacity .18s ease,transform .18s ease}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(4)::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(2) td:nth-child(4)::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(3) td:nth-child(3)::after,
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(2) td:nth-child(4)::after{position:absolute;inset:4px;z-index:5;border-radius:12px;background-position:center;background-repeat:no-repeat;background-size:cover;box-shadow:0 10px 24px rgba(16,42,67,.24);content:"";opacity:0;pointer-events:none;transform:scale(.96);transition:opacity .18s ease,transform .18s ease}
 
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(4)::after{background-image:url("imagenes-calendario/3-06.webp")}
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(2) td:nth-child(4)::after{background-image:url("imagenes-calendario/11-06.webp")}
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(3) td:nth-child(3)::after{background-image:url("imagenes-calendario/15-07.webp")}
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(2) td:nth-child(4)::after{background-image:url("imagenes-calendario/13-08.webp")}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(4)::after{background-image:url("imagenes-calendario/3-06.webp")}
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(2) td:nth-child(4)::after{background-image:url("imagenes-calendario/11-06.webp")}
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(3) td:nth-child(3)::after{background-image:url("imagenes-calendario/15-07.webp")}
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(2) td:nth-child(4)::after{background-image:url("imagenes-calendario/13-08.webp")}
 
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(4):hover::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(4):active::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(2) td:nth-child(4):hover::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(2) td:nth-child(4):active::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(3) td:nth-child(3):hover::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(3) td:nth-child(3):active::after,
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(2) td:nth-child(4):hover::after,
-.grid-meses>.mes:nth-child(5) tbody tr:nth-child(2) td:nth-child(4):active::after{opacity:1;transform:scale(1)}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(4):hover::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(4):active::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(2) td:nth-child(4):hover::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(2) td:nth-child(4):active::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(3) td:nth-child(3):hover::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(3) td:nth-child(3):active::after,
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(2) td:nth-child(4):hover::after,
+#calendario-anio-2026>.mes:nth-child(5) tbody tr:nth-child(2) td:nth-child(4):active::after{opacity:1;transform:scale(1)}
 
 /* Fotografías de mayo: días 15 y 28. */
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(5),
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(4){cursor:zoom-in}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(5),
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(4){cursor:zoom-in}
 
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(5)::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(4)::after{position:absolute;inset:4px;z-index:5;border-radius:12px;background-position:center;background-repeat:no-repeat;background-size:cover;box-shadow:0 10px 24px rgba(16,42,67,.24);content:"";opacity:0;pointer-events:none;transform:scale(.96);transition:opacity .18s ease,transform .18s ease}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(5)::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(4)::after{position:absolute;inset:4px;z-index:5;border-radius:12px;background-position:center;background-repeat:no-repeat;background-size:cover;box-shadow:0 10px 24px rgba(16,42,67,.24);content:"";opacity:0;pointer-events:none;transform:scale(.96);transition:opacity .18s ease,transform .18s ease}
 
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(5)::after{background-image:url("imagenes-calendario/15-05.webp")}
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(4)::after{background-image:url("imagenes-calendario/28-05.webp")}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(5)::after{background-image:url("imagenes-calendario/15-05.webp")}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(4)::after{background-image:url("imagenes-calendario/28-05.webp")}
 
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(5):hover::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(5):active::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(4):hover::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(4):active::after{opacity:1;transform:scale(1)}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(5):hover::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(5):active::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(4):hover::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(4):active::after{opacity:1;transform:scale(1)}
 
 /* Fotografías incorporadas: abril 1, 23, 28; mayo 12, 27; julio 21. */
-.grid-meses>.mes:nth-child(1) tbody tr:nth-child(1) td:nth-child(3),
-.grid-meses>.mes:nth-child(1) tbody tr:nth-child(4) td:nth-child(4),
-.grid-meses>.mes:nth-child(1) tbody tr:nth-child(5) td:nth-child(2),
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(2),
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(3),
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(2){cursor:zoom-in}
+#calendario-anio-2026>.mes:nth-child(1) tbody tr:nth-child(1) td:nth-child(3),
+#calendario-anio-2026>.mes:nth-child(1) tbody tr:nth-child(4) td:nth-child(4),
+#calendario-anio-2026>.mes:nth-child(1) tbody tr:nth-child(5) td:nth-child(2),
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(2),
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(3),
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(2){cursor:zoom-in}
 
-.grid-meses>.mes:nth-child(1) tbody tr:nth-child(1) td:nth-child(3)::after,
-.grid-meses>.mes:nth-child(1) tbody tr:nth-child(4) td:nth-child(4)::after,
-.grid-meses>.mes:nth-child(1) tbody tr:nth-child(5) td:nth-child(2)::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(2)::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(3)::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(2)::after{position:absolute;inset:4px;z-index:5;border-radius:12px;background-position:center;background-repeat:no-repeat;background-size:cover;box-shadow:0 10px 24px rgba(16,42,67,.24);content:"";opacity:0;pointer-events:none;transform:scale(.96);transition:opacity .18s ease,transform .18s ease}
+#calendario-anio-2026>.mes:nth-child(1) tbody tr:nth-child(1) td:nth-child(3)::after,
+#calendario-anio-2026>.mes:nth-child(1) tbody tr:nth-child(4) td:nth-child(4)::after,
+#calendario-anio-2026>.mes:nth-child(1) tbody tr:nth-child(5) td:nth-child(2)::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(2)::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(3)::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(2)::after{position:absolute;inset:4px;z-index:5;border-radius:12px;background-position:center;background-repeat:no-repeat;background-size:cover;box-shadow:0 10px 24px rgba(16,42,67,.24);content:"";opacity:0;pointer-events:none;transform:scale(.96);transition:opacity .18s ease,transform .18s ease}
 
-.grid-meses>.mes:nth-child(1) tbody tr:nth-child(1) td:nth-child(3)::after{background-image:url("imagenes-calendario/1-04.webp")}
-.grid-meses>.mes:nth-child(1) tbody tr:nth-child(4) td:nth-child(4)::after{background-image:url("imagenes-calendario/23-04.webp")}
-.grid-meses>.mes:nth-child(1) tbody tr:nth-child(5) td:nth-child(2)::after{background-image:url("imagenes-calendario/28-04.webp")}
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(2)::after{background-image:url("imagenes-calendario/12-05.webp")}
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(3)::after{background-image:url("imagenes-calendario/27-05.webp")}
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(2)::after{background-image:url("imagenes-calendario/21-07.webp")}
+#calendario-anio-2026>.mes:nth-child(1) tbody tr:nth-child(1) td:nth-child(3)::after{background-image:url("imagenes-calendario/1-04.webp")}
+#calendario-anio-2026>.mes:nth-child(1) tbody tr:nth-child(4) td:nth-child(4)::after{background-image:url("imagenes-calendario/23-04.webp")}
+#calendario-anio-2026>.mes:nth-child(1) tbody tr:nth-child(5) td:nth-child(2)::after{background-image:url("imagenes-calendario/28-04.webp")}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(2)::after{background-image:url("imagenes-calendario/12-05.webp")}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(3)::after{background-image:url("imagenes-calendario/27-05.webp")}
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(2)::after{background-image:url("imagenes-calendario/21-07.webp")}
 
-.grid-meses>.mes:nth-child(1) tbody tr:nth-child(1) td:nth-child(3):hover::after,
-.grid-meses>.mes:nth-child(1) tbody tr:nth-child(1) td:nth-child(3):active::after,
-.grid-meses>.mes:nth-child(1) tbody tr:nth-child(4) td:nth-child(4):hover::after,
-.grid-meses>.mes:nth-child(1) tbody tr:nth-child(4) td:nth-child(4):active::after,
-.grid-meses>.mes:nth-child(1) tbody tr:nth-child(5) td:nth-child(2):hover::after,
-.grid-meses>.mes:nth-child(1) tbody tr:nth-child(5) td:nth-child(2):active::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(2):hover::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(2):active::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(3):hover::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(3):active::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(2):hover::after,
-.grid-meses>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(2):active::after{opacity:1;transform:scale(1)}
+#calendario-anio-2026>.mes:nth-child(1) tbody tr:nth-child(1) td:nth-child(3):hover::after,
+#calendario-anio-2026>.mes:nth-child(1) tbody tr:nth-child(1) td:nth-child(3):active::after,
+#calendario-anio-2026>.mes:nth-child(1) tbody tr:nth-child(4) td:nth-child(4):hover::after,
+#calendario-anio-2026>.mes:nth-child(1) tbody tr:nth-child(4) td:nth-child(4):active::after,
+#calendario-anio-2026>.mes:nth-child(1) tbody tr:nth-child(5) td:nth-child(2):hover::after,
+#calendario-anio-2026>.mes:nth-child(1) tbody tr:nth-child(5) td:nth-child(2):active::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(2):hover::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(3) td:nth-child(2):active::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(3):hover::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(3):active::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(2):hover::after,
+#calendario-anio-2026>.mes:nth-child(4) tbody tr:nth-child(4) td:nth-child(2):active::after{opacity:1;transform:scale(1)}
 
 
 /* Evidencias fotográficas de setiembre: reunión del 14 y asistencia técnica del 24.
    Se reutiliza el comportamiento visual de las fotografías del calendario. */
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(1),
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(4) td:nth-child(4){cursor:zoom-in}
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(1),
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(4) td:nth-child(4){cursor:zoom-in}
 
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(1)::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(4) td:nth-child(4)::after{
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(1)::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(4) td:nth-child(4)::after{
   position:absolute;inset:4px;z-index:5;border-radius:12px;
   background-position:center;background-repeat:no-repeat;background-size:cover;
   box-shadow:0 10px 24px rgba(16,42,67,.24);content:"";opacity:0;
   pointer-events:none;transform:scale(.96);
   transition:opacity .18s ease,transform .18s ease;
 }
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(1)::after{
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(1)::after{
   background-image:url("imagenes-calendario/14-09.webp")
 }
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(4) td:nth-child(4)::after{
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(4) td:nth-child(4)::after{
   background-image:url("imagenes-calendario/24-09.webp")
 }
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(1):hover::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(1):active::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(4) td:nth-child(4):hover::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(4) td:nth-child(4):active::after{
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(1):hover::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(3) td:nth-child(1):active::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(4) td:nth-child(4):hover::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(4) td:nth-child(4):active::after{
   opacity:1;transform:scale(1)
 }
 
@@ -338,34 +338,34 @@
 }
 
 /* Evidencias fotográficas de junio: 16 y 25. */
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(3) td:nth-child(2),
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(4){cursor:zoom-in}
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(3) td:nth-child(2),
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(4){cursor:zoom-in}
 
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(3) td:nth-child(2)::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(4)::after{
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(3) td:nth-child(2)::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(4)::after{
   position:absolute;inset:4px;z-index:5;border-radius:12px;
   background-position:center;background-repeat:no-repeat;background-size:cover;
   box-shadow:0 10px 24px rgba(16,42,67,.24);content:"";opacity:0;
   pointer-events:none;transform:scale(.96);
   transition:opacity .18s ease,transform .18s ease;
 }
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(3) td:nth-child(2)::after{
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(3) td:nth-child(2)::after{
   background-image:url("imagenes-calendario/16-06.webp")
 }
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(4)::after{
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(4)::after{
   background-image:url("imagenes-calendario/25-06.webp")
 }
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(3) td:nth-child(2):hover::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(3) td:nth-child(2):active::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(4):hover::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(4):active::after{
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(3) td:nth-child(2):hover::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(3) td:nth-child(2):active::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(4):hover::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(4) td:nth-child(4):active::after{
   opacity:1;transform:scale(1)
 }
 
 /* Evidencia fotográfica de junio: 18. */
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(3) td:nth-child(4){cursor:zoom-in}
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(3) td:nth-child(4){cursor:zoom-in}
 
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(3) td:nth-child(4)::after{
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(3) td:nth-child(4)::after{
   position:absolute;
   inset:4px;
   z-index:5;
@@ -382,16 +382,16 @@
   transition:opacity .18s ease,transform .18s ease;
 }
 
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(3) td:nth-child(4):hover::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(3) td:nth-child(4):active::after{
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(3) td:nth-child(4):hover::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(3) td:nth-child(4):active::after{
   opacity:1;
   transform:scale(1);
 }
 
 /* Evidencia fotográfica de junio: 12. */
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(2) td:nth-child(5){cursor:zoom-in}
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(2) td:nth-child(5){cursor:zoom-in}
 
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(2) td:nth-child(5)::after{
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(2) td:nth-child(5)::after{
   position:absolute;
   inset:4px;
   z-index:5;
@@ -408,18 +408,18 @@
   transition:opacity .18s ease,transform .18s ease;
 }
 
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(2) td:nth-child(5):hover::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(2) td:nth-child(5):active::after{
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(2) td:nth-child(5):hover::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(2) td:nth-child(5):active::after{
   opacity:1;
   transform:scale(1);
 }
 
 /* Nuevas evidencias: 29 de mayo y 03 de junio. */
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(5),
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(3){cursor:zoom-in}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(5),
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(3){cursor:zoom-in}
 
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(5)::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(3)::after{
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(5)::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(3)::after{
   position:absolute;
   inset:4px;
   z-index:5;
@@ -434,16 +434,16 @@
   transform:scale(.96);
   transition:opacity .18s ease,transform .18s ease;
 }
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(5)::after{
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(5)::after{
   background-image:url("29-05.webp?v=2")
 }
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(3)::after{
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(3)::after{
   background-image:url("03-06.webp?v=2")
 }
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(5):hover::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(5):active::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(3):hover::after,
-.grid-meses>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(3):active::after{
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(5):hover::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(5) td:nth-child(5):active::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(3):hover::after,
+#calendario-anio-2026>.mes:nth-child(3) tbody tr:nth-child(1) td:nth-child(3):active::after{
   opacity:1;
   transform:scale(1)
 }
@@ -480,9 +480,9 @@
 }
 
 /* Evidencia fotográfica de mayo: 5. */
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(2) td:nth-child(2){cursor:zoom-in}
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(2) td:nth-child(2){cursor:zoom-in}
 
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(2) td:nth-child(2)::after{
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(2) td:nth-child(2)::after{
   position:absolute;
   inset:4px;
   z-index:5;
@@ -499,16 +499,16 @@
   transition:opacity .18s ease,transform .18s ease;
 }
 
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(2) td:nth-child(2):hover::after,
-.grid-meses>.mes:nth-child(2) tbody tr:nth-child(2) td:nth-child(2):active::after{
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(2) td:nth-child(2):hover::after,
+#calendario-anio-2026>.mes:nth-child(2) tbody tr:nth-child(2) td:nth-child(2):active::after{
   opacity:1;
   transform:scale(1);
 }
 
 /* Evidencia fotográfica de setiembre: 25. */
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(4) td:nth-child(5){cursor:zoom-in}
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(4) td:nth-child(5){cursor:zoom-in}
 
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(4) td:nth-child(5)::after{
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(4) td:nth-child(5)::after{
   position:absolute;
   inset:4px;
   z-index:5;
@@ -525,8 +525,8 @@
   transition:opacity .18s ease,transform .18s ease;
 }
 
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(4) td:nth-child(5):hover::after,
-.grid-meses>.mes:nth-child(6) tbody tr:nth-child(4) td:nth-child(5):active::after{
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(4) td:nth-child(5):hover::after,
+#calendario-anio-2026>.mes:nth-child(6) tbody tr:nth-child(4) td:nth-child(5):active::after{
   opacity:1;
   transform:scale(1);
 }
